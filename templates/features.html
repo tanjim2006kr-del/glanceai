@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Features{% endblock %}
+{% block content %}
+<section class="page-header">
+    <h1>Widgets that work where you look</h1>
+    <p>35+ one-tap AI widgets for your home screen and lock screen</p>
+</section>
+
+<div class="grid-2">
+    {% for w in widgets %}
+    <div class="feature-card {{ w.color }}">
+        <div class="icon">{{ w.icon }}</div>
+        <h3>{{ w.title }}</h3>
+        <p>{{ w.desc }}</p>
+        <a href="{{ url_for('contact') }}" class="card-link">Try it →</a>
+    </div>
+    {% endfor %}
+</div>
+
+<div class="platforms">
+    <p><strong>Works on:</strong> iOS · Android · macOS · Windows</p>
+</div>
+{% endblock %}

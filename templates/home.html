@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<section class="hero">
+    <div class="hero-text">
+        <span class="badge">NEW · Works on iOS & Android</span>
+        <h1>One-tap AI, right on your home screen</h1>
+        <p>Answers in under 3 seconds. No app switching, no copy-paste. Access GPT, Claude, and Gemini directly from your phone or desktop.</p>
+        <div class="hero-buttons">
+            <a href="{{ url_for('contact') }}" class="btn-primary">Join the waitlist</a>
+            <a href="{{ url_for('features') }}" class="btn-secondary">See features</a>
+        </div>
+        <div class="trust-strip">
+            <span>✓ Under 3 sec</span>
+            <span>✓ GPT, Claude, Gemini</span>
+            <span>✓ Zero data retention</span>
+        </div>
+    </div>
+    <div class="phone-mockup">
+        <div class="phone-time">9:41</div>
+        <div class="widget-preview purple">🎤 Voice note → task added (&lt; 3s)</div>
+        <div class="widget-preview orange">📷 Snap & Translate ready</div>
+        <div class="widget-preview white">Today: 3 events · 5 unread</div>
+    </div>
+</section>
+{% endblock %}

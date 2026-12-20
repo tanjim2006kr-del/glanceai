@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Contact & Waitlist{% endblock %}
+{% block content %}
+<section class="page-header">
+    <h1>Get early access</h1>
+    <p>Join the waitlist or send us a question. We read every message.</p>
+</section>
+
+<div class="grid-2">
+    <div class="info-box">
+        <h3>Contact Information</h3>
+        <p><strong>Email:</strong> hello@glanceai.com</p>
+        <p><strong>Teams:</strong> Request a B2B demo anytime</p>
+        <p><strong>Regions:</strong> North America & South Korea</p>
+    </div>
+
+    <form method="POST" action="{{ url_for('contact') }}" class="waitlist-form">
+        <label>Name</label>
+        <input type="text" name="name" placeholder="Your name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="you@example.com" required>
+
+        <label>I'm interested in:</label>
+        <select name="plan">
+            <option value="Free">Free Tier</option>
+            <option value="Pro" selected>GlanceAI Pro ($6.99/mo)</option>
+            <option value="Teams">GlanceAI Teams ($14.99/seat)</option>
+        </select>
+
+        <label>Message (optional)</label>
+        <textarea name="message" rows="3" placeholder="Questions or feedback..."></textarea>
+
+        <button type="submit" class="btn-primary full-width">Join the waitlist</button>
+        <p class="privacy-note">We never share your email.</p>
+    </form>
+</div>
+{% endblock %}
