@@ -1,5 +1,7 @@
 # GlanceAI — One-Tap AI Home Screen & Lock Screen Widgets
-https://drive.google.com/file/d/1UPP0o2Vv3yoCTlqXS2y7D9MQtzX-lNOC/view?usp=sharing
+Live Link http://203.252.136.17:60501/
+
+Guide Video https://drive.google.com/file/d/1UPP0o2Vv3yoCTlqXS2y7D9MQtzX-lNOC/view?usp=sharing
 
 GlanceAI is a 4-page Python Flask web application for a mobile and desktop AI widget startup. Users can explore 35+ one-tap AI widgets (Voice-to-Action, Snap & Translate, Daily Briefing, Custom Shortcuts), compare pricing plans (Free, Pro, Teams), and join the waitlist saved in SQLite.
 
